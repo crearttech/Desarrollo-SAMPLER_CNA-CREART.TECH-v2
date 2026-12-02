@@ -1,6 +1,6 @@
-# DESARROLLO DE SAMPLER V2
+# DESARROLLO DE DERBYSAMPL.I V2
 
-**Looper / Sampler de audio en tiempo real construido sobre Daisy Seed.**
+**Looper / Sampler de audio en tiempo real construido sobre Plataforma de desarrollo Daisy Seed.**
 
 SAMPLER es un dispositivo de audio portátil que permite grabar, reproducir, sobreponer capas (overdub) y manipular loops en tiempo real con efectos y control visual mediante pantalla TFT.
 
@@ -76,13 +76,8 @@ Desarrollo-SAMPLER_CNA-CREART.TECH-v2/
 ## Desarrolladores
 
 **Crearttech**
-- Andrés Melo
-- Kelly Melo
-- Rodrigo Aguilar
+**En codesarrollo con el equipo de CENTRO NACIONAL DE LAS ARTES- Delia Zapata Olivella DELIA**
 
-**En colaboración con DELIA**
-- Javier Beltrán
-- Santiago Gasca
 
 **Crearttech** — Bogotá, Colombia, 2026
 

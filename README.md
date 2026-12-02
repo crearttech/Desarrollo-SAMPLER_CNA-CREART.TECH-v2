@@ -57,9 +57,12 @@ Desarrollo-SAMPLER_CNA-CREART.TECH-v2/
 └── Schematic_SAMPLER_CREARTTECH_CNAV2.pdf   # Esquemático V2: placa principal y placa de teclas
 ```
 
-## Esquemático
-
+## Electrónica 
+## Esquemático 
 `Schematic_SAMPLER_CREARTTECH_CNAV2.pdf` — esquemático de la placa principal visto desde atrás (lado de soldadura), con la forma de la PCB y una tabla de conexiones. Debajo incluye el esquemático de la placa de teclas.
+## Tarjetas electrónicas PCB 
+## Gerber 
+
 
 ## Instalación
 
